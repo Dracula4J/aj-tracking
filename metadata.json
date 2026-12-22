@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSpend 2027",
+  "description": "Mobile-first PWA for daily personal expense and income tracking using voice dictation and Google Sheets sync.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
